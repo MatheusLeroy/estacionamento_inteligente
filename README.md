@@ -137,13 +137,13 @@ estacionamento-inteligente/
 
 ### Fotos da montagem
 
-![Visão geral da montagem](imagens/vista_superior.jpg)
-![Vista de cima do circuito](imagens/montagem_superior.jpg)
-![Cancela](imagens/hcsr04_cancela.jpg)
-![Montagem](imagens/arduino_protoboard.jpg)
-![Maquete](imagens/maquete.jpg)
-![Leds e Sensores](imagens/montagem_ledesensoresTRCT5000.jpg)
-![Vagas](imagens/vagas.jpg)
+![Visão geral da montagem](imagens/vista_superior.jpeg)
+![Vista de cima do circuito](imagens/montagem_superior.jpeg)
+![Cancela](imagens/hcsr04_cancela.jpeg)
+![Montagem](imagens/arduino_protoboard.jpeg)
+![Maquete](imagens/maquete.jpeg)
+![Leds e Sensores](imagens/montagem_ledesensoresTRCT5000.jpeg)
+![Vagas](imagens/vagas.jpeg)
 
 [Ver todas as fotos da pasta](imagens/)
 
