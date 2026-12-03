@@ -2,12 +2,13 @@
 
 Sistema de estacionamento automatizado feito com Arduino Mega 2560. Um sensor ultrassônico detecta o carro na entrada e o servo motor abre a cancela se houver vaga livre. Quatro sensores TCRT5000 monitoram as vagas, e LEDs verdes e vermelhos mostram quais estão livres ou ocupadas. O sistema também cronometra o tempo de permanência de cada carro e, quando ele passa pelo sensor de saída, mostra no visor qual vaga foi liberada e por quanto tempo ficou ocupada, como se fosse um checkout.
 
-> Projeto desenvolvido para a disciplina **[nome da disciplina]**, do curso de **[nome do curso]**, na **[nome da faculdade]**, sob orientação do(a) professor(a) **[nome do professor]**.
+> Projeto desenvolvido para a disciplina **Microprocessadores e Microcontroladores**, do curso de **Engenharia da Computação**, no **Centro Universitário UNA - Betim**, sob orientação do(a) professor(a) **André Rodrigues**.
 
 ## Integrantes
 
-- [Nome do integrante 1](https://github.com/usuario1)
-- [Nome do integrante 2](https://github.com/usuario2)
+- Matheus Leroy(https://github.com/MatheusLeroy)
+- Fabrício Soares(https://github.com/usuario2)
+- Henrique Teodoro(https://github.com/usuario3)
 
 ## Funcionalidades
 
@@ -77,9 +78,7 @@ Os fluxogramas detalhados de cada etapa e a explicação do código por tópicos
 
 Esquema elétrico: veja a pasta [`docs/`](docs/).
 
-<!-- Quando tiver o esquema, descomente a linha abaixo:
-![Esquema elétrico](docs/esquema_eletrico.png)
--->
+
 
 ## Bibliotecas necessárias
 
@@ -136,10 +135,6 @@ estacionamento-inteligente/
 
 ## Demonstração
 
-<!-- Adicione aqui fotos da montagem, um GIF ou o link de um vídeo:
-![Montagem do projeto](imagens/foto_montagem.jpg)
-[Vídeo de demonstração](https://youtube.com/...)
--->
 
 ## Licença
 
