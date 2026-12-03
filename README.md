@@ -76,7 +76,7 @@ Os fluxogramas detalhados de cada etapa e a explicação do código por tópicos
 | LEDs vermelhos (vagas 1 a 4) | 22, 26, 30, 34 | Vaga ocupada |
 | LEDs verdes (vagas 1 a 4) | 24, 28, 32, 36 | Vaga livre |
 
-Esquema elétrico: veja a pasta [`docs/`](docs/).
+Esquema elétrico: veja a pasta [Esquema elétrico](docs/esquema_eletrico.png).
 
 
 
