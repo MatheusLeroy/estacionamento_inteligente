@@ -7,8 +7,8 @@ Sistema de estacionamento automatizado feito com Arduino Mega 2560. Um sensor ul
 ## Integrantes
 
 - Matheus Leroy(https://github.com/MatheusLeroy)
-- Fabrício Soares(https://github.com/usuario2)
-- Henrique Teodoro(https://github.com/usuario3)
+- Fabrício Soares(https://github.com/Fabricio-Bromatte)
+- Henrique Teodoro(https://github.com/tEoSs023)
 
 ## Funcionalidades
 
